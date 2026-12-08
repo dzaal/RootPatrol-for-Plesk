@@ -1,8 +1,8 @@
-# RootPatrol by Digizaal
+# RootPatrol by Microscience
 
 Malware hunting, cleanup and reputation monitoring for every website on a Plesk server.
 
-Extension id: `rootpatrol`. Panel: `/modules/rootpatrol/`.
+Extension id: `rootpatrol`. Panel: `/modules/rootpatrol/`. Current version: 2.26.7.
 
 This repository is public and contains the installable packages only. Each release has its own zip.
 
